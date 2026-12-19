@@ -1,0 +1,1 @@
+The four tests in `document-store.test.js` are the JavaScript equivalents of the four Python `DocumentUpsertTests` supplied with the original application. They use Vitest and in-memory fakes, so no external credentials or network connection are needed.

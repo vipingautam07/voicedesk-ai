@@ -1,0 +1,9 @@
+node_modules/
+**/node_modules/
+.env
+**/.env
+client/dist/
+server/model_cache/
+server/local_cache/
+*.log
+.DS_Store

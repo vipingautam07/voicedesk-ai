@@ -1,0 +1,31 @@
+{
+  "name": "customer-support-voice-agent-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@openai/agents": "^0.23.2",
+    "@qdrant/js-client-rest": "^1.15.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^5.1.0",
+    "fastembed": "^3.0.0",
+    "firecrawl": "^4.15.0",
+    "openai": "^6.15.0",
+    "uuid": "^13.0.0",
+    "ws": "^8.23.3",
+    "zod": "^4.1.12"
+  },
+  "devDependencies": {
+    "vitest": "^4.0.15"
+  }
+}
